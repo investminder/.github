@@ -1,3 +1,11 @@
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/investminder/.github/main/assets/investminder-banner-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/investminder/.github/main/assets/investminder-banner-light.svg" />
+    <img alt="Investminder — Plan. Pick. Ride the market." src="https://raw.githubusercontent.com/investminder/.github/main/assets/investminder-banner-light.svg" width="900" />
+  </picture>
+</p>
+
 <div align="center">
 
 # Investminder
